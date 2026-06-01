@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculadora de Recibos Docentes</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="logo-box"><img src="logos.png" alt="Logos"></div>
+  <h1>Calculadora de Recibos Docentes</h1>
+</header>
+
+<main>
+  <div class="card">
+    <h2>Subir recibo</h2>
+    <input type="file" id="imageInput" accept=".jpg,.jpeg,.png">
+    <p>Seleccione una captura del recibo de pago.</p>
+
+    <h3>Datos detectados (ingreso manual)</h3>
+    <label>Total asignaciones:</label>
+    <input type="number" id="asignaciones" step="0.01">
+
+    <label>Total deducciones:</label>
+    <input type="number" id="deducciones" step="0.01">
+
+    <label>Años de servicio:</label>
+    <input type="number" id="anios" step="1">
+
+    <button onclick="calcular()">Calcular</button>
+
+    <div id="resultado"></div>
+  </div>
+
+  <div class="nota">
+    <strong>Aclaratoria:</strong> Estos montos son aproximados, basado en las explicaciones dadas por el usuario Jesús Duque de Tiktok Anatomía del Derecho @abg_jesusduque.
+  </div>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
